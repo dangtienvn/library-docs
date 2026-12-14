@@ -1,0 +1,2 @@
+`INSTALL_NOTES`: 
+> **Lưu ý cho thành viên mới:** Trước khi tạo commit đầu tiên trên máy dùng chung, hãy kiểm tra danh tính Git bằng các lệnh `git config user.name`, `git config user.email` và `git var GIT_AUTHOR_IDENT`. Nếu thông tin chưa chính xác, hãy cấu hình lại bằng `git config --global` hoặc `git config --local` tùy phạm vi sử dụng. Việc này giúp commit ghi nhận đúng tác giả, tránh sử dụng nhầm danh tính của máy lab hoặc thành viên khác.
